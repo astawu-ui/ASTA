@@ -1,9 +1,9 @@
 {
-    "version":  "3.7.0",
-    "url":  "https://raw.githubusercontent.com/astawu-ui/ASTA/main/%E7%89%9B%E6%9D%A5%E4%BA%86%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v3.7.0.bat",
-    "sha256":  "955571c357a3ebebbc93e366ce7c9d8f522018bdcc99289a2b2f7bc69d0c6c53",
-    "date":  "2026-11-13",
+    "version":  "3.7.1",
+    "url":  "https://raw.githubusercontent.com/astawu-ui/ASTA/main/%E7%89%9B%E6%9D%A5%E4%BA%86%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v3.7.1.bat",
+    "sha256":  "e93ef1b16b061feb63889fec8b82f130659a73f02bd76330e6424fb8410bc8fd",
+    "date":  "2026-12-01",
     "notes":  [
-                  "新增 实时金价"
+                  "降雨概率低于 40% 不再提醒带伞"
               ]
 }
