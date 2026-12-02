@@ -1,9 +1,9 @@
 {
-    "version":  "3.7.1",
-    "url":  "https://raw.githubusercontent.com/astawu-ui/ASTA/main/%E7%89%9B%E6%9D%A5%E4%BA%86%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v3.7.1.bat",
-    "sha256":  "e93ef1b16b061feb63889fec8b82f130659a73f02bd76330e6424fb8410bc8fd",
+    "version":  "3.8.0",
+    "url":  "https://raw.githubusercontent.com/astawu-ui/ASTA/main/%E7%89%9B%E6%9D%A5%E4%BA%86%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v3.8.0.bat",
+    "sha256":  "52398c7110fe85ff6a19e97daf71fa694cdc685458ac3f9cc9c5e4fffdfd5357",
     "date":  "2026-12-01",
     "notes":  [
-                  "降雨概率低于 40% 不再提醒带伞"
+                  "天气数据源改为国内（腾讯天气）"
               ]
 }
