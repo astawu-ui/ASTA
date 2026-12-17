@@ -1,9 +1,10 @@
 {
-    "version":  "3.8.0",
-    "url":  "https://raw.githubusercontent.com/astawu-ui/ASTA/main/%E7%89%9B%E6%9D%A5%E4%BA%86%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v3.8.0.bat",
-    "sha256":  "52398c7110fe85ff6a19e97daf71fa694cdc685458ac3f9cc9c5e4fffdfd5357",
-    "date":  "2026-12-01",
+    "version":  "3.9.0",
+    "url":  "https://raw.githubusercontent.com/astawu-ui/ASTA/main/%E7%89%9B%E6%9D%A5%E4%BA%86%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v3.9.0.bat",
+    "sha256":  "9dddd88947dd0f83257f0691668bc9f5a749bef9a5f3594971aa3c17a5a50351",
+    "date":  "2026-12-16",
+    "force":  true,
     "notes":  [
-                  "天气数据源改为国内（腾讯天气）"
+                  "取消奶蛙形象，仅保留牛来了"
               ]
 }
